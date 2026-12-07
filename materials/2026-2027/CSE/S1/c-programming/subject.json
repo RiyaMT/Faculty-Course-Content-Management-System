@@ -1,0 +1,31 @@
+{
+  "subjectName": "C Programming",
+  "subjectCode": "DEMO-C-PROG",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S1",
+  "scheme": "KTU 2024 Regulation",
+  "description": "Introduction to problem solving and procedural programming using C, including data types, operators, control structures, arrays, functions, pointers and basic file handling.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Problem Solving and C"
+    },
+    {
+      "id": "module-02",
+      "name": "Data Types, Operators and Control Structures"
+    },
+    {
+      "id": "module-03",
+      "name": "Arrays and Strings"
+    },
+    {
+      "id": "module-04",
+      "name": "Functions and Pointers"
+    },
+    {
+      "id": "module-05",
+      "name": "Structures and File Handling"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s1-c-programming",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S1",
+      "subjectName": "C Programming",
+      "subjectCode": "DEMO-C-PROG",
+      "path": "materials/2026-2027/CSE/S1/c-programming/"
+    },
+    {
+      "id": "2026-2027-cse-s3-oop-java",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Object-Oriented Programming with Java",
+      "subjectCode": "DEMO-JAVA",
+      "path": "materials/2026-2027/CSE/S3/object-oriented-programming-with-java/"
+    },
+    {
+      "id": "2026-2027-cse-s5-dbms",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-DBMS",
+      "path": "materials/2026-2027/CSE/S5/database-management-systems/"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faculty Learning Portal</title>
+  <meta name="description" content="Subject-wise learning materials and faculty profile.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () { try { var t = localStorage.getItem("fcms-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="demo-banner"></div>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <section id="hero" class="hero" aria-label="Introduction"></section>
+
+    <section class="section" aria-labelledby="current-h">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="current-h">Currently handled subjects</h2>
+            <p>Subjects taught in the current academic year.</p>
+          </div>
+          <a class="btn" href="subjects.html">All subjects</a>
+        </div>
+        <div id="current-subjects"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quick-h" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="quick-h">Quick access to learning materials</h2>
+            <p>Jump straight into a few resources. Open a subject for the complete, module-wise list.</p>
+          </div>
+        </div>
+        <div id="quick-access"></div>
+      </div>
+    </section>
+
+    <section id="expertise-section" class="section" aria-labelledby="exp-h" style="padding-top:0">
+      <div class="container">
+        <h2 id="exp-h">Areas of expertise</h2>
+        <div id="expertise"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

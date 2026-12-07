@@ -1,0 +1,31 @@
+{
+  "subjectName": "Object-Oriented Programming with Java",
+  "subjectCode": "DEMO-JAVA",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "KTU 2024 Regulation",
+  "description": "Fundamentals of Java programming and object-oriented design, including classes, objects, inheritance, polymorphism, interfaces, exception handling, collections, GUI programming and database connectivity.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Java Fundamentals and Programming Environment"
+    },
+    {
+      "id": "module-02",
+      "name": "Classes, Objects, Constructors and Encapsulation"
+    },
+    {
+      "id": "module-03",
+      "name": "Inheritance and Polymorphism"
+    },
+    {
+      "id": "module-04",
+      "name": "Interfaces, Packages and Exception Handling"
+    },
+    {
+      "id": "module-05",
+      "name": "Collections, GUI and JDBC"
+    }
+  ]
+}

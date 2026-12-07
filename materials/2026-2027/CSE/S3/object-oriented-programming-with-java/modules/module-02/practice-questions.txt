@@ -1,0 +1,10 @@
+MODULE 2 - CLASSES, OBJECTS, CONSTRUCTORS AND ENCAPSULATION
+PRACTICE QUESTIONS (DEMONSTRATION MATERIAL - NOT OFFICIAL)
+
+1. Differentiate between a class and an object with a real-world example.
+2. What is a constructor? How does it differ from a normal method?
+3. Explain constructor overloading with a short example.
+4. What is encapsulation? Why are fields usually declared private?
+5. What does the 'this' keyword refer to?
+6. Create a class Rectangle with length and width, a constructor, and a method area().
+7. What is the difference between static and non-static members?

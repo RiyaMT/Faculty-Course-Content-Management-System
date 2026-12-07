@@ -1,0 +1,41 @@
+{
+  "materials": [
+    {
+      "title": "Module Outline (Demo)",
+      "category": "syllabus",
+      "type": "Syllabus Outline",
+      "file": "syllabus/module-outline.md",
+      "description": "Demonstration material (not an official college or university resource). Lists the module titles only. Replace with the official syllabus."
+    },
+    {
+      "title": "Module 1 Introductory Notes (Demo)",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/java-fundamentals-notes.md",
+      "description": "Demonstration material (not an official college or university resource). JDK, JRE, JVM and your first Java program."
+    },
+    {
+      "title": "Module 2 Practice Questions (Demo)",
+      "category": "modules",
+      "module": "module-02",
+      "type": "Practice Questions",
+      "file": "modules/module-02/practice-questions.txt",
+      "description": "Demonstration material (not an official college or university resource). Questions on classes, constructors and encapsulation."
+    },
+    {
+      "title": "Assignment 1 (Demo)",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material (not an official college or university resource). Design a Book class with encapsulation."
+    },
+    {
+      "title": "Inheritance and Overriding",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/InheritanceDemo.java",
+      "description": "Demonstration material (not an official college or university resource). A small Animal/Dog example of inheritance and polymorphism."
+    }
+  ]
+}

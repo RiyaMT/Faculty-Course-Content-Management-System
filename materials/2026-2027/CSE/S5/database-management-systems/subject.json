@@ -1,0 +1,31 @@
+{
+  "subjectName": "Database Management Systems",
+  "subjectCode": "DEMO-DBMS",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "KTU 2024 Regulation",
+  "description": "Concepts of database systems, data modelling, relational databases, SQL, normalization, transaction processing and database design.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Database System Concepts and Architecture"
+    },
+    {
+      "id": "module-02",
+      "name": "ER Model and Relational Data Model"
+    },
+    {
+      "id": "module-03",
+      "name": "SQL and Relational Operations"
+    },
+    {
+      "id": "module-04",
+      "name": "Functional Dependencies and Normalization"
+    },
+    {
+      "id": "module-05",
+      "name": "Transactions, Concurrency and Recovery"
+    }
+  ]
+}

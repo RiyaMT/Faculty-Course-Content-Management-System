@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "title": "Module Outline (Demo)",
+      "category": "syllabus",
+      "type": "Syllabus Outline",
+      "file": "syllabus/module-outline.md",
+      "description": "Demonstration material (not an official college or university resource). Lists the module titles only. Replace with the official syllabus."
+    },
+    {
+      "title": "Module 1 Introductory Notes (Demo)",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/introduction-to-c-notes.md",
+      "description": "Demonstration material (not an official college or university resource). Problem solving, program structure and the compilation process."
+    },
+    {
+      "title": "Module 2 Practice Questions (Demo)",
+      "category": "modules",
+      "module": "module-02",
+      "type": "Practice Questions",
+      "file": "modules/module-02/practice-questions.txt",
+      "description": "Demonstration material (not an official college or university resource). Short practice questions on types, operators and loops."
+    },
+    {
+      "title": "Assignment 1 (Demo)",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material (not an official college or university resource). Five starter programming exercises."
+    },
+    {
+      "title": "Hello Program",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/hello.c",
+      "description": "Demonstration material (not an official college or university resource). The classic first program in C."
+    },
+    {
+      "title": "Sum and Average of an Array",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/sum-of-array.c",
+      "description": "Demonstration material (not an official college or university resource). Uses an array and a for loop."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+MODULE 2 - DATA TYPES, OPERATORS AND CONTROL STRUCTURES
+PRACTICE QUESTIONS (DEMONSTRATION MATERIAL - NOT OFFICIAL)
+
+1. List the basic data types in C and state the typical use of each.
+2. What is the output of:  int a = 7, b = 2;  printf("%d %d", a / b, a % b);
+3. Explain the difference between == and = with an example.
+4. Write a program to check whether a number is even or odd.
+5. Write a program that prints the multiplication table of a number read from the user.
+6. Compare while, do-while and for loops. When would you choose each?
+7. What does the break statement do inside a switch? What happens if it is missing?
